@@ -6,13 +6,14 @@ function App() {
     const [quote, setQuote] = useState("");
     const [author, setAuthor] = useState("");
     const [loading, setLoading] = useState(false);
+    const API_URL = import.meta.env.VITE_API_URL;
 
     async function handleClick() {
 
         setLoading(true);
 
         try {
-            const response = await fetch("http://localhost:5000/message");
+            const response = await fetch("${API_URL}/message");
 
             if (!response.ok) {
                 throw new Error("Request failed");
