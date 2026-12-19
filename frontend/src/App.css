@@ -1,0 +1,133 @@
+/* Main Background */
+
+.container {
+    min-height: 100vh;
+    width: 100%;
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* Main Card */
+
+.quote-card {
+    background: white;
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Heading */
+
+.quote-card h1 {
+    color: #1e3a8a;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* Subtitle */
+
+.subtitle {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* Blue Button */
+
+.quote-button {
+    background-color: #2563eb;
+    color: white;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 35px;
+}
+
+/* Button Hover */
+
+.quote-button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0px 5px 15px rgba(37, 99, 235, 0.3);
+}
+
+/* Disabled Button */
+
+.quote-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Quote Display Box */
+
+.quote-box {
+    background-color: #eff6ff;
+    border-left: 5px solid #2563eb;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+/* Quote Text */
+
+.quote-text {
+    font-size: 22px;
+    color: #1e293b;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Author Name */
+
+.author {
+    font-size: 17px;
+    font-weight: bold;
+    color: #2563eb;
+    text-align: right;
+}
+
+/* Footer */
+
+.footer {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 25px;
+}
+
+.footer a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .quote-card {
+        padding: 25px;
+    }
+
+    .quote-card h1 {
+        font-size: 24px;
+    }
+
+    .quote-text {
+        font-size: 18px;
+    }
+
+    .quote-button {
+        width: 100%;
+    }
+
+}
