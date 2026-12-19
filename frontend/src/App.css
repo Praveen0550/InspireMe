@@ -131,3 +131,109 @@
     }
 
 }
+
+/* Review button */
+.review-open-button {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    z-index: 1000;
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Review popup background */
+.review-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+/* Popup card */
+.review-popup {
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+/* Close button */
+.review-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: transparent;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Form */
+.review-popup form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.review-popup input,
+.review-popup select,
+.review-popup textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.submit-review-button {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-review-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.review-message {
+    text-align: center;
+    font-weight: bold;
+}
+
+.review-message.success {
+    color: green;
+}
+
+.review-message.error {
+    color: red;
+}
+
+@media (max-width: 600px) {
+    .review-open-button {
+        top: 12px;
+        right: 12px;
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+}
