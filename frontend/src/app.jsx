@@ -13,7 +13,7 @@ function App() {
         setLoading(true);
 
         try {
-            const response = await fetch("${API_URL}/message");
+            const response = await fetch(`${API_URL}/message`);
 
             if (!response.ok) {
                 throw new Error("Request failed");
